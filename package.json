@@ -4,7 +4,6 @@
   "description": "my first socket.io app",
   "dependencies": {
     "express": "^4.22.1",
-    "nodemon": "^2.0.4",
     "ws": "^7.5.10"
   },
   "main": "index.js",
@@ -21,5 +20,11 @@
   "bugs": {
     "url": "https://github.com/michaelhsilva/canvasgame/issues"
   },
-  "homepage": "https://github.com/michaelhsilva/canvasgame#readme"
+  "homepage": "https://github.com/michaelhsilva/canvasgame#readme",
+  "devDependencies": {
+    "nodemon": "^3.1.11"
+  },
+  "overrides": {
+    "qs": "^6.16.3"
+  }
 }
